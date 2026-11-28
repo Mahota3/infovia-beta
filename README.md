@@ -4,7 +4,23 @@ Avisos de trânsito entre condutores de **Pemba** e **Nampula**: filas, buracos,
 
 > Esta é uma **versão de teste**. Podem aparecer erros. A sua opinião ajuda a melhorar a app.
 
-## Descarregar (Android, cerca de 5 MB)
+**Página para escolher a cidade (Android e iPhone): https://mahota3.github.io/infovia-beta/**
+
+## iPhone
+
+Abra no **Safari** o link da sua cidade e ponha a app no ecrã principal:
+
+| Cidade | Link |
+|---|---|
+| **Pemba** | https://mahota3.github.io/infovia-beta/pemba/ |
+| **Nampula** | https://mahota3.github.io/infovia-beta/nampula/ |
+
+1. Toque em **Partilhar** (o quadrado com a seta para cima) e escolha **Adicionar ao ecrã principal**.
+2. Abra a InfoVia pelo novo ícone e permita a localização **"Ao usar a app"**.
+3. Toque uma vez no ecrã depois de abrir (o iPhone só liga o som depois de um toque) e desligue o modo silencioso.
+4. Deixe a app aberta e à frente durante a viagem: se mudar de app ou bloquear o ecrã, o iPhone pára o GPS e os avisos. No iPhone a app não vibra.
+
+## Android (cerca de 5 MB)
 
 | Cidade | Link |
 |---|---|
