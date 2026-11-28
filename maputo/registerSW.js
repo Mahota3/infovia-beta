@@ -1,0 +1,1 @@
+if('serviceWorker' in navigator) {window.addEventListener('load', () => {navigator.serviceWorker.register('/infovia-beta/maputo/sw.js', { scope: '/infovia-beta/maputo/' })})}
