@@ -1,0 +1,95 @@
+<!doctype html>
+<html lang="pt">
+<head>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+  <title>InfoVia — versão de teste</title>
+  <meta name="description" content="Alertas de trânsito entre condutores de Pemba e Nampula: filas, buracos, controlos e acidentes. Versão de teste para Android e iPhone." />
+  <meta name="theme-color" content="#020617" />
+  <link rel="icon" type="image/svg+xml" href="icon.svg" />
+  <link rel="apple-touch-icon" href="apple-touch-icon.png" />
+  <style>
+    :root { color-scheme: dark; }
+    * { box-sizing: border-box; }
+    body {
+      margin: 0; background: #020617; color: #e2e8f0;
+      font: 16px/1.5 system-ui, -apple-system, "Segoe UI", Roboto, sans-serif;
+    }
+    main { max-width: 640px; margin: 0 auto; padding: 24px 16px 48px; }
+    h1 { margin: 8px 0 0; font-size: 34px; color: #f59e0b; letter-spacing: -0.5px; }
+    .tag { display: inline-block; margin-top: 4px; padding: 2px 8px; border-radius: 6px; font-size: 12px; font-weight: 700;
+           color: #fda4af; background: rgba(244, 63, 94, .12); border: 1px solid rgba(244, 63, 94, .35); }
+    p.lead { color: #cbd5e1; margin: 14px 0 22px; }
+    .city { border: 1px solid #1e293b; background: #0b1220; border-radius: 16px; padding: 16px; margin-bottom: 14px; }
+    .city h2 { margin: 0 0 12px; font-size: 20px; color: #fff; }
+    .btn { display: block; text-align: center; text-decoration: none; font-weight: 800; border-radius: 12px; padding: 13px 14px; margin-top: 8px; }
+    .btn.open { background: #f59e0b; color: #0b1220; }
+    .btn.apk { background: #0f172a; color: #e2e8f0; border: 1px solid #334155; }
+    .btn small { display: block; font-weight: 600; font-size: 12px; opacity: .8; }
+    h3 { margin: 28px 0 8px; font-size: 17px; color: #fff; }
+    ol, ul { margin: 0; padding-left: 22px; color: #cbd5e1; }
+    li { margin: 6px 0; }
+    .note { border-radius: 12px; padding: 12px 14px; margin-top: 12px; font-size: 14px; }
+    .note.safety { background: rgba(245, 158, 11, .1); border: 1px solid rgba(245, 158, 11, .35); color: #fde68a; }
+    .note.iphone { background: rgba(56, 189, 248, .08); border: 1px solid rgba(56, 189, 248, .3); color: #bae6fd; }
+    footer { margin-top: 32px; font-size: 12px; color: #64748b; }
+  </style>
+</head>
+<body>
+<main>
+  <h1>InfoVia</h1>
+  <span class="tag">VERSÃO DE TESTE</span>
+  <p class="lead">Avisos de trânsito entre condutores: filas, buracos, controlos rodoviários e acidentes, com som e voz, para não precisar de olhar para o telemóvel.</p>
+
+  <div class="city">
+    <h2>Pemba</h2>
+    <a class="btn open" href="pemba/">Abrir a InfoVia Pemba<small>iPhone (Safari) ou qualquer telemóvel</small></a>
+    <a class="btn apk" href="https://github.com/Mahota3/infovia-beta/releases/latest/download/InfoVia-Pemba.apk">Android: descarregar a app<small>APK, cerca de 5 MB</small></a>
+  </div>
+
+  <div class="city">
+    <h2>Nampula</h2>
+    <a class="btn open" href="nampula/">Abrir a InfoVia Nampula<small>iPhone (Safari) ou qualquer telemóvel</small></a>
+    <a class="btn apk" href="https://github.com/Mahota3/infovia-beta/releases/latest/download/InfoVia-Nampula.apk">Android: descarregar a app<small>APK, cerca de 5 MB</small></a>
+  </div>
+
+  <h3>No iPhone: pôr no ecrã principal</h3>
+  <ol>
+    <li>Abra esta página no <strong>Safari</strong> e toque em <strong>Abrir a InfoVia</strong> da sua cidade.</li>
+    <li>Toque em <strong>Partilhar</strong> (o quadrado com a seta para cima).</li>
+    <li>Escolha <strong>Adicionar ao ecrã principal</strong> e confirme.</li>
+    <li>Abra a InfoVia pelo novo ícone e permita a localização <strong>"Ao usar a app"</strong>.</li>
+  </ol>
+
+  <div class="note iphone">
+    <strong>No iPhone, para ouvir os avisos:</strong>
+    <ul>
+      <li>Toque uma vez no ecrã depois de abrir a app (o iPhone só liga o som depois de um toque).</li>
+      <li>Desligue o modo silencioso (o botão no lado do iPhone).</li>
+      <li>Deixe a InfoVia aberta e à frente durante a viagem: se mudar de app ou bloquear o ecrã, o iPhone pára o GPS e os avisos.</li>
+      <li>O iPhone não vibra nesta versão; o som e a voz funcionam.</li>
+    </ul>
+  </div>
+
+  <h3>Como usar</h3>
+  <ul>
+    <li><strong>Segure</strong> o botão laranja meio segundo e, sem levantar o dedo, <strong>deslize</strong> para o tipo: ▲ Trânsito Lento · ▶ Perigo na Via · ◀ Controlo Rodoviário · ▼ Acidente / Avaria. Solte para enviar.</li>
+    <li>Tem <strong>6 segundos para "Desfazer"</strong>. Soltar sem deslizar só marca o local para classificar depois.</li>
+    <li>Perto de um alerta de outro condutor, ouve um som e um aviso de voz.</li>
+  </ul>
+
+  <div class="note safety"><strong>Segurança:</strong> não manuseie o telemóvel com o carro em andamento. Use um suporte e ouça os avisos em alta-voz.</div>
+
+  <h3>Diga-nos o que achou</h3>
+  <ol>
+    <li>O aviso soou quando se aproximou de um alerta?</li>
+    <li>Conseguiu deslizar para o tipo certo sem olhar?</li>
+    <li>O que o confundiu?</li>
+    <li>Qual é o modelo do seu telemóvel?</li>
+  </ol>
+  <p style="color:#94a3b8;font-size:14px">Responda a quem lhe enviou o link, ou toque em <strong>BETA</strong> no topo da app para enviar um relatório.</p>
+
+  <footer>Mapa © Esri, HERE, Garmin, OpenStreetMap · Vias © OpenStreetMap (ODbL)</footer>
+</main>
+</body>
+</html>

@@ -1,0 +1,1 @@
+if('serviceWorker' in navigator) {window.addEventListener('load', () => {navigator.serviceWorker.register('/infovia-beta/pemba/sw.js', { scope: '/infovia-beta/pemba/' })})}
