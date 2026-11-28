@@ -1,6 +1,6 @@
 # InfoVia — versão de teste (BETA)
 
-Avisos de trânsito entre condutores de **Pemba** e **Nampula**: filas, buracos, controlos rodoviários e acidentes, com som e voz, para não precisar de olhar para o telemóvel.
+Avisos de trânsito entre condutores de **Pemba**, **Nampula** e **Maputo** (com Matola): filas, buracos, controlos rodoviários e acidentes, com som e voz, para não precisar de olhar para o telemóvel.
 
 > Esta é uma **versão de teste**. Podem aparecer erros. A sua opinião ajuda a melhorar a app.
 
@@ -14,6 +14,7 @@ Abra no **Safari** o link da sua cidade e ponha a app no ecrã principal:
 |---|---|
 | **Pemba** | https://mahota3.github.io/infovia-beta/pemba/ |
 | **Nampula** | https://mahota3.github.io/infovia-beta/nampula/ |
+| **Maputo** | https://mahota3.github.io/infovia-beta/maputo/ |
 
 1. Toque em **Partilhar** (o quadrado com a seta para cima) e escolha **Adicionar ao ecrã principal**.
 2. Abra a InfoVia pelo novo ícone e permita a localização **"Ao usar a app"**.
@@ -26,6 +27,7 @@ Abra no **Safari** o link da sua cidade e ponha a app no ecrã principal:
 |---|---|
 | **Pemba** | [InfoVia-Pemba.apk](https://github.com/Mahota3/infovia-beta/releases/latest/download/InfoVia-Pemba.apk) |
 | **Nampula** | [InfoVia-Nampula.apk](https://github.com/Mahota3/infovia-beta/releases/latest/download/InfoVia-Nampula.apk) |
+| **Maputo** | [InfoVia-Maputo.apk](https://github.com/Mahota3/infovia-beta/releases/latest/download/InfoVia-Maputo.apk) |
 
 Os links dão sempre a versão mais recente. Versões anteriores: [Releases](https://github.com/Mahota3/infovia-beta/releases).
 
